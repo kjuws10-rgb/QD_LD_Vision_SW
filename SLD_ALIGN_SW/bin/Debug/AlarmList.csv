@@ -1,0 +1,9 @@
+AlarmNo,ID,Type,Detail,Solution
+1001,Align Retry Count Over,A,설정된 Retry 횟수 보다 Align 시도 횟수가 Over 되었을 경우 발생합니다. ,1. Align 카메라에 Mark가 존재하는지 확인합니다. 2. Align Mark가 제대로 등록되었는지 확인 바랍니다. 
+1002,CAMERA_CONNECT_FAIL,A,카메라 연결이 끊겼을 경우 발생합니다. ,카메라 및 카메라케이블 확인 바랍니다. 
+1003,INTERFACE_TIMEOUT,W,인터페이스 간 신호 수신 누락 TimeOut(10s),인터페이스간 신호 누락 Alarm 입니다. 인터페이스 확인 바랍니다. 
+1004,STAGE_MOVE_LIMIT_ERR,W,UVW 이동 Limit Alarm,PLC 판넬을 이용하여 UVW Home 재 구동 후 동작하시기 바랍니다. 
+1005,PLC_ALARM,W,PLC 연결 해제 되었을 경우 발생합니다. ,PLC 연결 확인 바랍니다.
+1006,Alarm 3,W,Alarm 3,Alarm 3
+1007,Alarm 4,W,Alarm 4,Alarm 4
+1008,Alarm 5,W,Alarm 5,Alarm 5

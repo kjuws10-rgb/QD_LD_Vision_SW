@@ -1,0 +1,4 @@
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\bin\x64\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\bin\x64\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\obj\x64\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\obj\x64\Debug\Obj_Log.pdb

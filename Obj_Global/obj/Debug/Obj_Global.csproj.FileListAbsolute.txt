@@ -1,0 +1,650 @@
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Enum\obj\Debug\Obj_Global.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Enum\obj\Debug\Obj_Enum.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Enum\bin\Debug\Obj_Enum.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Enum\bin\Debug\Obj_Enum.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Enum\obj\Debug\Obj_Enum.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Enum\obj\Debug\Obj_Enum.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Enum\bin\Debug\Obj_Enum.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Enum\bin\Debug\Obj_Enum.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Enum\obj\Debug\Obj_Enum.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Enum.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\bin\Debug\Obj_Enum.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\bin\Debug\Obj_Enum.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Enum.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\bin\Debug\Obj_Enum.dll
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\bin\Debug\Obj_Enum.pdb
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Enum.dll
+D:\2_VisionProgram\SLD_ALIGN_SW\Obj_Enum\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Gloval\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Gloval\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Gloval\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Gloval\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Gloval\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200327_V1_Melsec개선\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\bin\Debug\halcondotnet.xml
+D:\IJP\0. SW\IJP_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.0\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.01\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_SubGUI.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_Log.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_SubGUI.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\bin\Debug\Obj_Log.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.12\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.13\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.14\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.15\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.152\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\halcondotnet.xml
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\halcondotnet.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\bin\Debug\halcondotnet.xml
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\0. VISION SW\IJP_ALIGN_SW_v1.153\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\bin\Debug\halcondotnet.xml
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.154\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\bin\Debug\halcondotnet.dll
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\bin\Debug\halcondotnet.xml
+D:\IJP\0. SW\IJP_ALIGN_SW_v1.155\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\halcondotnet.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\halcondotnet.xml
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\halcondotnet.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\halcondotnet.xml
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\bin\Debug\halcondotnet.xml
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Global\obj\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\obj\Debug\Obj_Global.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\obj\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\obj\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Global\obj\Debug\Obj_Global.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\obj\Debug\Obj_Global.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\obj\Debug\Obj_Global.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\obj\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Global\obj\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Global.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Global.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Enum.pdb
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Global.csproj.AssemblyReference.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Global.csproj.CoreCompileInputs.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Enum.dll
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Global\obj\Debug\Obj_Enum.pdb

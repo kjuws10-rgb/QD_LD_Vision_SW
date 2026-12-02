@@ -1,0 +1,8 @@
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\bin\Debug\Obj_SystemInit.exe
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\bin\Debug\Obj_SystemInit.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.csprojResolveAssemblyReference.cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.POP_FORM_SYSTEM_INIT.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.Properties.Resources.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.csproj.GenerateResource.Cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.exe
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_SystemInit\obj\x86\Debug\Obj_SystemInit.pdb

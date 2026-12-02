@@ -1,0 +1,739 @@
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\EasyAlign.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\halcondotnet.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_PARAM.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_LIGHT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_MODEL_RCP.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_PLC_IO_TEST.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\halcondotnet.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\bin\x64\Debug\halcondotnet.xml
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_LIGHT.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_PARAM.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_MODEL_RCP.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_PLC_IO_TEST.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\1. Program\SLD_ALIGN_SW_200521_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\halcondotnet.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Enum.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_SharedMMF.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Thread.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\Obj_Timer.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\halcondotnet.xml
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\bin\x64\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_LIGHT.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_PARAM.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_MODEL_RCP.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_PLC_IO_TEST.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_LIGHT.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_PARAM.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_MODEL_RCP.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_PLC_IO_TEST.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10.Program\New_SLD_ALIGN_SW_200624_V2\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10.Program\New_SLD_ALIGN_SW_200624_V2\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\11.NewProgram\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\11.NewProgram\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200708_V2\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200708_V2\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_MODEL_CREATE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_REVIEW_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_REVIEW.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_UVWSTAGE.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210607_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210607_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.fAlarm.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIG.12871BCF.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe.config
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\SLD_ALIGN_SW.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Thread.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Timer.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Thread.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\Obj_Timer.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\halcondotnet.xml
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\bin\Debug\ko\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIG.12871BCF.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.AssemblyReference.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe.config
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_CAL_DATA.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_LIGHT.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_MODEL_CREATE.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_CAMERA_ALIGN_PARAM.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FROM_ALARM.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_VISION.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_ALIGN.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.P_FORM_ALIGN_CORE.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_INTERFACE.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.FORM_MAIN.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.Properties.Resources.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_BOTTOM.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_LOGVIEW.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.S_FORM_TOP.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.GenerateResource.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.csproj.CoreCompileInputs.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.exe
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\SLD_ALIGN_SW\obj\x64\Debug\SLD_ALIGN_SW.pdb

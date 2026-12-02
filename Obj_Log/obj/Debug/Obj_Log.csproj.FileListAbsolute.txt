@@ -1,0 +1,820 @@
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.01\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.01\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.01\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.01\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.02\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.02\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.02\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.02\Obj_Ini\obj\Debug\Obj_Log.pdb
+C:\Documents and Settings\Administrator\Desktop\LMS_MONITORING_v1.02\Obj_Ini\bin\Debug\Obj_Log.dll
+C:\Documents and Settings\Administrator\Desktop\LMS_MONITORING_v1.02\Obj_Ini\bin\Debug\Obj_Log.pdb
+C:\Documents and Settings\Administrator\Desktop\LMS_MONITORING_v1.02\Obj_Ini\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\Administrator\Desktop\LMS_MONITORING_v1.02\Obj_Ini\obj\Debug\Obj_Log.dll
+C:\Documents and Settings\Administrator\Desktop\LMS_MONITORING_v1.02\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.03\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.03\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Project\2016년도\8G EV\진행업무\APP\LMS_MONITORING_v1.03\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\진행업무\APP\LMS_MONITORING_v1.03\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\2016년도\8G EV\진행업무\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Project\2016년도\8G EV\진행업무\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\2016년도\8G EV\진행업무\APP\LMS_MONITORING_v1.03\Obj_Ini\obj\Debug\Obj_Log.pdb
+C:\Users\jwkang01\Documents\Visual Studio 2010\Projects\MASK_EX_REPT\Obj_Ini\bin\Debug\Obj_Log.dll
+C:\Users\jwkang01\Documents\Visual Studio 2010\Projects\MASK_EX_REPT\Obj_Ini\bin\Debug\Obj_Log.pdb
+C:\Users\jwkang01\Documents\Visual Studio 2010\Projects\MASK_EX_REPT\Obj_Ini\obj\Debug\Obj_Log.dll
+C:\Users\jwkang01\Documents\Visual Studio 2010\Projects\MASK_EX_REPT\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\학습자료\etc\MY_LIB\LIB_LIST\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\학습자료\etc\MY_LIB\LIB_LIST\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\학습자료\etc\MY_LIB\LIB_LIST\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\학습자료\etc\MY_LIB\LIB_LIST\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN_WONIK\Obj_Ini\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN\Obj_Ini\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN\Obj_Ini\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN\Obj_Ini\obj\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN\Obj_Ini\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\E3_ALIGN\Obj_Ini\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+C:\Users\Administrator\Documents\Visual Studio 2010\Projects\WindowsFormsApplication3\Obj_Log\bin\Debug\Obj_Log.dll
+C:\Users\Administrator\Documents\Visual Studio 2010\Projects\WindowsFormsApplication3\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\Users\Administrator\Documents\Visual Studio 2010\Projects\WindowsFormsApplication3\Obj_Log\obj\Debug\Obj_Log.dll
+C:\Users\Administrator\Documents\Visual Studio 2010\Projects\WindowsFormsApplication3\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\개발 관련자료\개발자료\AlignTest\E3_ALIGN_WONIK\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\개발 관련자료\개발자료\AlignTest\E3_ALIGN_WONIK\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\개발 관련자료\개발자료\AlignTest\E3_ALIGN_WONIK\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\개발 관련자료\개발자료\AlignTest\E3_ALIGN_WONIK\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_Log\obj\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\obj\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_Log\obj\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\obj\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\obj\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\bin\Debug\Obj_Def.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\bin\Debug\Obj_Def.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Log\bin\Debug\Obj_Log.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Log\obj\Debug\Obj_Log.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Log\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Log\bin\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Log\bin\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Log\obj\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_Log\obj\Debug\Obj_Log.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Log\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Log\obj\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\bin\Debug\Obj_Log.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\obj\Debug\Obj_Log.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\obj\Debug\Obj_Log.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\obj\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\obj\Debug\Obj_Log.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\obj\Debug\Obj_Log.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\obj\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_Log\obj\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.pdb
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.csproj.AssemblyReference.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.csproj.CoreCompileInputs.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.dll
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_Log\obj\Debug\Obj_Log.pdb

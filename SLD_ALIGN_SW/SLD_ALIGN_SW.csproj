@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9B21965C-B85C-4179-80B9-B78C65AA81CF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SLD_ALIGN_SW</RootNamespace>
+    <AssemblyName>SLD_ALIGN_SW</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <Optimize>false</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Rotate7.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="atf_net, Version=2.3.32.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\atf_net.dll</HintPath>
+    </Reference>
+    <Reference Include="EasyAlign, Version=1.0.7417.33064, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\EasyAlign.dll</HintPath>
+    </Reference>
+    <Reference Include="halcondotnet, Version=18.11.2.0, Culture=neutral, PublicKeyToken=4973bed59ddbf2b8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\Program Files\MVTec\HALCON-13.0\bin\dotnet35\halcondotnet.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Align\CAlignCore.cs" />
+    <Compile Include="Align\P_FORM_CAL_DATA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Align\P_FORM_CAL_DATA.Designer.cs">
+      <DependentUpon>P_FORM_CAL_DATA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Camera\Align\CCameraAlign.cs" />
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_LIGHT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_LIGHT.Designer.cs">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_LIGHT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN.designer.cs">
+      <DependentUpon>S_FORM_CAMERA_ALIGN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_MODEL_CREATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_MODEL_CREATE.designer.cs">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_MODEL_CREATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_PARAM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Camera\Align\S_FORM_CAMERA_ALIGN_PARAM.Designer.cs">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_PARAM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CMelsec.cs" />
+    <Compile Include="CSafety.cs" />
+    <Compile Include="Device\CAlignLight.cs" />
+    <Compile Include="S_FORM_ALARM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_ALARM.Designer.cs">
+      <DependentUpon>S_FORM_ALARM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="S_FORM_VISION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_VISION.Designer.cs">
+      <DependentUpon>S_FORM_VISION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Process\CAlignProcess.cs" />
+    <Compile Include="CResult.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="S_FORM_ALIGN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_ALIGN.Designer.cs">
+      <DependentUpon>S_FORM_ALIGN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Align\P_FORM_ALIGN_CORE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Align\P_FORM_ALIGN_CORE.Designer.cs">
+      <DependentUpon>P_FORM_ALIGN_CORE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="S_FORM_INTERFACE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_INTERFACE.Designer.cs">
+      <DependentUpon>S_FORM_INTERFACE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORM_MAIN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORM_MAIN.Designer.cs">
+      <DependentUpon>FORM_MAIN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainControl.cs" />
+    <Compile Include="Process\CMainProcess.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="S_FORM_BOTTOM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_BOTTOM.designer.cs">
+      <DependentUpon>S_FORM_BOTTOM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="S_FORM_LOGVIEW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_LOGVIEW.Designer.cs">
+      <DependentUpon>S_FORM_LOGVIEW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="S_FORM_TOP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="S_FORM_TOP.Designer.cs">
+      <DependentUpon>S_FORM_TOP.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Align\P_FORM_CAL_DATA.resx">
+      <DependentUpon>P_FORM_CAL_DATA.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Camera\Align\S_FORM_CAMERA_ALIGN.resx">
+      <DependentUpon>S_FORM_CAMERA_ALIGN.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Camera\Align\S_FORM_CAMERA_ALIGN_LIGHT.resx">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_LIGHT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Camera\Align\S_FORM_CAMERA_ALIGN_MODEL_CREATE.resx">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_MODEL_CREATE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Camera\Align\S_FORM_CAMERA_ALIGN_PARAM.resx">
+      <DependentUpon>S_FORM_CAMERA_ALIGN_PARAM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_ALARM.resx">
+      <DependentUpon>S_FORM_ALARM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_VISION.resx">
+      <DependentUpon>S_FORM_VISION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_ALIGN.resx">
+      <DependentUpon>S_FORM_ALIGN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Align\P_FORM_ALIGN_CORE.resx">
+      <DependentUpon>P_FORM_ALIGN_CORE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_INTERFACE.resx">
+      <DependentUpon>S_FORM_INTERFACE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORM_MAIN.resx">
+      <DependentUpon>FORM_MAIN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_BOTTOM.resx">
+      <DependentUpon>S_FORM_BOTTOM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_LOGVIEW.resx">
+      <DependentUpon>S_FORM_LOGVIEW.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="S_FORM_TOP.resx">
+      <DependentUpon>S_FORM_TOP.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Obj_Global\Obj_Global.csproj">
+      <Project>{52ab8bef-a858-42bd-8ea9-b4443e048c30}</Project>
+      <Name>Obj_Global</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Obj_Log\Obj_Log.csproj">
+      <Project>{a2c6a33b-8858-4e18-8df4-6c9efe29085e}</Project>
+      <Name>Obj_Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Obj_SubGUI\Obj_SubGUI.csproj">
+      <Project>{5975CCD1-B4FB-4135-931A-6F2A0BC8734A}</Project>
+      <Name>Obj_SubGUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Obj_Thread\Obj_Thread.csproj">
+      <Project>{d68a90e5-323c-497b-9f1c-ed6d20e4d574}</Project>
+      <Name>Obj_Thread</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Obj_Timer\Obj_Timer.csproj">
+      <Project>{BB613424-185E-4F25-8295-5FC0D1C3451C}</Project>
+      <Name>Obj_Timer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\경고.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\로고.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Rotate7.ico" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

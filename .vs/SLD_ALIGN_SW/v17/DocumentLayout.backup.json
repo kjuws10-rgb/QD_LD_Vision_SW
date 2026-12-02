@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\device\\calignlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\device\\calignlight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|r:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\jwkang01-rn01_pc1\\git\\visionsw\\ld\\qd\\new_sld_align_sw_260507_visionsw_v2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\process\\cmainprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\process\\cmainprocess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\s_form_top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\s_form_top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\s_form_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\s_form_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\camera\\align\\s_form_camera_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\camera\\align\\s_form_camera_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\s_form_top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\s_form_top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\sld_align_sw\\s_form_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9B21965C-B85C-4179-80B9-B78C65AA81CF}|SLD_ALIGN_SW\\SLD_ALIGN_SW.csproj|solutionrelative:sld_align_sw\\s_form_align.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "S_FORM_TOP.cs",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "ToolTip": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "RelativeToolTip": "SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "ViewState": "AgIAAGIBAAAAAAAAAAAuwHkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:21:04.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "S_FORM_TOP.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\S_FORM_TOP.cs",
+              "ToolTip": "C:\\ProgramData\\eXsoft\\IEDM\\FileTemp\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_TOP.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T02:21:04.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "S_FORM_ALIGN.cs",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "ToolTip": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "RelativeToolTip": "SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "ViewState": "AgIAANgCAAAAAAAAAAAuwP4CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:11:24.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "S_FORM_ALIGN.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\S_FORM_ALIGN.cs",
+              "ToolTip": "C:\\ProgramData\\eXsoft\\IEDM\\FileTemp\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\S_FORM_ALIGN.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:11:06.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "S_FORM_CAMERA_ALIGN.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Camera\\Align\\S_FORM_CAMERA_ALIGN.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\Camera\\Align\\S_FORM_CAMERA_ALIGN.cs",
+              "ToolTip": "C:\\ProgramData\\eXsoft\\IEDM\\FileTemp\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Camera\\Align\\S_FORM_CAMERA_ALIGN.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:10:41.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CMainProcess.cs",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Process\\CMainProcess.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\Process\\CMainProcess.cs",
+              "ToolTip": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Process\\CMainProcess.cs",
+              "RelativeToolTip": "SLD_ALIGN_SW\\Process\\CMainProcess.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwF8AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:58:28.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CAlignLight.cs",
+              "DocumentMoniker": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Device\\CAlignLight.cs",
+              "RelativeDocumentMoniker": "SLD_ALIGN_SW\\Device\\CAlignLight.cs",
+              "ToolTip": "R:\\innoecm_private\u002B\\s\uB4DC\uB77C\uC774\uBE0C\\JWKANG01-RN01_PC1\\GIT\\VisionSW\\LD\\QD\\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_\uC870\uBA85\uC81C\uC5B4\uAC1C\uC120\\SLD_ALIGN_SW\\Device\\CAlignLight.cs",
+              "RelativeToolTip": "SLD_ALIGN_SW\\Device\\CAlignLight.cs",
+              "ViewState": "AgIAAJkBAAAAAAAAAAAAAGEIAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:37:22.135Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

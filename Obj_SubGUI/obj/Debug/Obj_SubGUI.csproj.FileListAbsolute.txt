@@ -1,0 +1,2074 @@
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_SubGUI.exe
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.exe
+D:\Project\PJT\E3\0. Program\E3 Aligner\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_SubGUI.exe
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.exe
+D:\E3_ALIGN_WONIK_v1.1\E3_ALIGN_WONIK_v1.1\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_SubGUI.exe
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.exe
+D:\E3_ALIGN_WONIK_v1.2\E3_ALIGN_WONIK_v1.2\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.3\E3_ALIGN_WONIK_v1.3\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.4\E3_ALIGN_WONIK_v1.4\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.4_1\E3_ALIGN_WONIK_v1.4_1\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.5\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.5\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.51\E3_ALIGN_WONIK_v1.51\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.52_현장작업\E3_ALIGN_WONIK_v1.52\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.53\E3_ALIGN_WONIK_v1.53\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Def.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Log.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+F:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.54\E3_ALIGN_WONIK_v1.54\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\E3_ALIGN_WONIK_v1.55\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.6\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.7\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.75\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\E3_ALIGN_WONIK_v1.80\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.85\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\Acronis\kjw\E3_ALIGN_WONIK_v1.90\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_Def.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_Log.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_SharedMMF.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_Def.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_Log.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\bin\Debug\Obj_SharedMMF.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_ALARM_BOX.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\E3_ALGIN_PROGRAM_Backup\E3_ALIGN_WONIK_v1.90_Final\Obj_SystemInit\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_MEL_IO.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_MSG_BOX.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\2G_E3_Alginer평가\E3_ALGIN_PROGRAM\EasyAlignAlgorithm개발\EasyAlignAlgorithm_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.POP_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181002\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181017\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181203\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181207\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181210\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181210_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181212_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181218\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181219\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181224\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_PECVD\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\PECVD_ALIGN_SW_181228\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\8G_SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190115\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190116\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\9. 8G_LASER_DRILLING\7. 프로그램\SLD_ALIGN_SW_190128\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190214\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190220\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190227\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190302\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190307\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190308\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\소스\SLD_ALIGN_SW_190309\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190311\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\PROJECT\8G_SLD\SLD_ALIGN_SW_190312\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190314\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190315\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190318\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190320\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190321\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190323\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190324\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190325\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190330\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190406\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190406_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190408_matro\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\Users\abc\Desktop\SLD_ALIGN_SW_190409\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190410_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190417\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190502\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190514\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190515\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190521\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190528\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190530\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190531\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190601_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190731\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_190731_r1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_190919\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191008_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191011_MultiMatching\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191016_AutoReview_L\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191017_2_SubProg\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191021_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191022_Motion\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191023_ImgProcOption\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191023_ImgProcOption_F1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191024_MotionDebug\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191024_MotionDebug_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191025\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191025_Btnexception\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191028\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191029\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191030_ATF_Line\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\IPS_Drilling\SLD_ALIGN_SW_191031\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_191031_CircleDetect\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200117_Align\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200129_ini추가\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\Users\choisg\Desktop\새 폴더\SLD_ALIGN_SW_200204\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.Cache
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_200205_모델생성개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojResolveAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_200206_global처리\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW_200213_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2. 비전프로그램\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200221_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW_200519_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\1. Program\SLD_ALIGN_SW_200521_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\8.5G SLD\Vision SW\SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.fAlarm.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\8G SLD\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\2_VisionProgram\강정우작업폴더\SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\kkk_SLD_ALIGN_SW_200610_v1.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW_200625_V1 - 복사본\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\SLD_ALIGN_SW_200706_V1_new\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210622_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210623_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\halcondotnet.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+D:\10. Program\0. new_version\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_210625_VisionSW_V1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csprojAssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CopyComplete
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_250219_VisionSW_V2\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_SubGUI.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_Log.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_Enum.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\halcondotnet.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_Log.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\bin\Debug\Obj_Enum.pdb
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.AssemblyReference.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.Up2Date
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+C:\ProgramData\eXsoft\IEDM\FileTemp\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.AssemblyReference.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_INIT_SETTING.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_LOG_BOX.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.P_FORM_SYSTEM_INIT.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.Properties.Resources.resources
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.GenerateResource.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.csproj.CoreCompileInputs.cache
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.dll
+R:\innoecm_private+\s드라이브\JWKANG01-RN01_PC1\GIT\VisionSW\LD\QD\New_SLD_ALIGN_SW_260507_VisionSW_V2.1_조명제어개선\Obj_SubGUI\obj\Debug\Obj_SubGUI.pdb
