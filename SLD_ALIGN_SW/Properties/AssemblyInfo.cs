@@ -33,5 +33,5 @@ using System.Runtime.InteropServices;
 // 지정되도록 할 수 있습니다.
 // [assembly: AssemblyVersion("1.0.*")]
 [assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("2026.12.16.0")]
-[assembly: AssemblyInformationalVersion("12.16.0")]
+[assembly: AssemblyFileVersion("2026.12.16.1")]
+[assembly: AssemblyInformationalVersion("12.16.1")]

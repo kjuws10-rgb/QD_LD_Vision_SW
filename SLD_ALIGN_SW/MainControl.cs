@@ -441,11 +441,7 @@ namespace SLD_ALIGN_SW
         {
             try
             {
-                if (!fMain.fInitSetting.SimMode && mintInitIndex == 100 && cLightParam != null)
-                {
-                    cLightParam.SaveAllFromCurrentCache(this);
-                }
-
+                // 수동 설정은 변경 시 저장한다. 종료 시 수신값이나 AutoLight 임시 OFF를 저장하지 않는다.
                 if (pProc != null)
                     pProc.Stop();
 
