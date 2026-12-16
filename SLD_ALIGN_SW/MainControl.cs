@@ -136,14 +136,9 @@ namespace SLD_ALIGN_SW
 
                     cLightParam.LoadSystemSettingFromIni();
 
-                    if (CVar.LIGHT_APPLY_SAVED_PARAM_ON_INIT)
-                    {
-                        cLightParam.ApplySavedCameraLightToController(this, true);
-                    }
-                    else
-                    {
-                        cLightParam.ApplySavedCameraLightToController(this, false);
-                    }
+                    // Populate the cache in both modes. Only equipment can send the saved values.
+                    cLightParam.ApplySavedCameraLightToController(this,
+                        !fMain.fInitSetting.SimMode && CVar.LIGHT_APPLY_SAVED_PARAM_ON_INIT);
 
                     bReturn = false;
                     break;
@@ -236,7 +231,8 @@ namespace SLD_ALIGN_SW
                     cAlignProc.Start(CVar.PROCESS_THREAD_TIMER, "Align Scanning");
                     cSafety.Start(CVar.SAFETY_THREAD_TIMER, "Safety Display Scanning");
 
-                    StartAlignLightThread();
+                    if (!fMain.fInitSetting.SimMode)
+                        StartAlignLightThread();
 
                     for (int i = 0; i < CVar.ALIGN_CAMERA_COUNT; i++)
                     {
@@ -265,25 +261,17 @@ namespace SLD_ALIGN_SW
                     mstrInitStatus = "기타 설정 업데이트";
                     mstrInitError = "No Error";
 
-                    // FolderMangement 실행여부 판단
-                    int bAbleCheck = 0;
-                    foreach (Process process in Process.GetProcesses())
+                    if (!fMain.fInitSetting.SimMode)
                     {
-                        if (process.ProcessName.StartsWith("FolderMangement"))
-                        {
-                            bAbleCheck++;
-                        }
+                        // This helper manages retention on the equipment log drive.
+                        Process[] running = Process.GetProcessesByName("FolderMangement");
+                        if (running.Length == 0)
+                            Process.Start(Path.Combine(Application.StartupPath, "FolderMangement.exe"));
+                        foreach (Process process in running)
+                            process.Dispose();
                     }
 
-                    if (bAbleCheck == 0)
-                    {
-                        Process.Start("FolderMangement.exe");
-                    }
-
-                    if (fMain.fInitSetting.SimMode)
-                        fTop.lbProgramMode.Text = "Simulation";
-                    else
-                        fTop.lbProgramMode.Text = "Equipment";
+                    fTop.lbProgramMode.Text = fMain.fInitSetting.SimMode ? "Simulation" : "Equipment";
 
                     mintInitIndex = 100;
                     bReturn = true;
@@ -453,7 +441,7 @@ namespace SLD_ALIGN_SW
         {
             try
             {
-                if (cLightParam != null)
+                if (!fMain.fInitSetting.SimMode && mintInitIndex == 100 && cLightParam != null)
                 {
                     cLightParam.SaveAllFromCurrentCache(this);
                 }

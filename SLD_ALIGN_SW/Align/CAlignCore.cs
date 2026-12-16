@@ -133,12 +133,12 @@ namespace SLD_ALIGN_SW
                     // 스테이지 파라미터 설정
                     if (mstAlignParam[i].StageType == CEnum.eSTAGETYPE.UVW)
                     {
-                        mstAlignParam[pMain.pfAlignCore.AlignStageNo].StagePos = new List<double>();
-                        mstAlignParam[pMain.pfAlignCore.AlignStageNo].StageDir = new List<double>();
-                        mwcEasyAlign.EasyAlignGetUvwxStageParams(pMain.pfAlignCore.AlignStageNo,
-                            ref mstAlignParam[pMain.pfAlignCore.AlignStageNo].StageRadius,
-                            mstAlignParam[pMain.pfAlignCore.AlignStageNo].StagePos,
-                            mstAlignParam[pMain.pfAlignCore.AlignStageNo].StageDir);
+                        mstAlignParam[i].StagePos = new List<double>();
+                        mstAlignParam[i].StageDir = new List<double>();
+                        mwcEasyAlign.EasyAlignGetUvwxStageParams(i,
+                            ref mstAlignParam[i].StageRadius,
+                            mstAlignParam[i].StagePos,
+                            mstAlignParam[i].StageDir);
                     }
 
                     // 얼라인 가중치 설정
@@ -213,14 +213,11 @@ namespace SLD_ALIGN_SW
 
         public void InitUpdateAlignParam(int stgNo)
         {
-            string filePath;
-            DirectoryInfo info = new DirectoryInfo(CVar.PathVariable.ALIGN_PATH);
-            FileInfo[] ArrStrFile = info.GetFiles("*.");
-            filePath = ArrStrFile[stgNo].FullName;
+            string filePath = Path.Combine(CVar.PathVariable.ALIGN_PATH, "EasyAlign " + stgNo);
 
             if (!mwcEasyAlign.EasyAlignReadConfigFile(stgNo, filePath))
             {
-                ////fAlarm.pfAlarm.SaveAlarm("InitUpdateAlignParam Error", "Your File is impaired", "Check your Calibration File", ALARM_TYPE.ABORT);
+                throw new InvalidDataException("스테이지 보정 파일을 읽지 못했습니다. " + filePath);
             }
             else
             {

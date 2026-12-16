@@ -9,7 +9,6 @@ using System.IO;
 using System.Drawing;
 using Obj_Thread;
 using Obj_Global;
-using Obj_Log;
 
 namespace SLD_ALIGN_SW
 {
@@ -56,7 +55,6 @@ namespace SLD_ALIGN_SW
         private int lpath = 0;
         private List<CStruct.MInfo> mMelData = new List<CStruct.MInfo>();
         private CStruct.MInfo MelUpdateData = new CStruct.MInfo();
-        private CIni cMelsecParam = new CIni("MelsecParam");
         private bool bMelsecWriteEventFlag = false;
         //private bool blnThreadStatus = true;
         public MainControl pMain;
@@ -69,17 +67,17 @@ namespace SLD_ALIGN_SW
             Initialize();
         }
 
+        private bool IsSimulationMode()
+        {
+            return pMain != null && pMain.fMain != null &&
+                pMain.fMain.fInitSetting != null && pMain.fMain.fInitSetting.SimMode;
+        }
+
         private void Initialize()
         {
             // Melsec관련 파라미터를 먼저 읽고 정의한 후 통신연결해야함
             ReadParam();
             MelsecOpen();
-            if (cMelsecParam.CreateIniFile(CVar.PathVariable.MELSEC_INI))
-            {
-
-            }
-            else
-            { }
             this.Start(CVar.MELSEC_THREAD_TIMER, "Melsec Display Scanning");
         }
         public void DeInitialize()
@@ -89,9 +87,8 @@ namespace SLD_ALIGN_SW
         }
         private void ReadParam()
         {
-            try
+            using (var sr = new StreamReader(CVar.PathVariable.MELSEC_INI))
             {
-                StreamReader sr = new StreamReader(Application.StartupPath + "\\Melsec.csv");
                 CStruct.MInfo mdata = new CStruct.MInfo();
                 string[] data;
                 string line;
@@ -146,6 +143,8 @@ namespace SLD_ALIGN_SW
                     data = line.Split(',');
 
                     mdata.No = int.Parse(data[0]);
+                    if (mdata.No != mMelData.Count)
+                        throw new InvalidDataException("Melsec.csv의 I/O 번호가 연속되지 않습니다. " + mdata.No);
                     mdata.IOName = data[1];
                     if (data[2] == "I")
                         mdata.InOut = CEnum.M_InOut.In;
@@ -163,9 +162,11 @@ namespace SLD_ALIGN_SW
                     mMelData.Add(mdata);
                 }
             }
-            catch
-            { }
+
+            if (mMelData.Count < Enum.GetValues(typeof(M_ID)).Length)
+                throw new InvalidDataException("Melsec.csv에 필요한 I/O 항목이 누락되었습니다.");
         }
+
         public override void Run()
         {
             lock(CVar.MelsecVariable.mobjLock)
@@ -333,6 +334,12 @@ namespace SLD_ALIGN_SW
         //Open
         private void MelsecOpen()
         {
+            if (IsSimulationMode())
+            {
+                CVar.MelsecVariable.mblnPlcCommStatus = false;
+                return;
+            }
+
             try
             {
                 nRtn = mdOpen(CVar.MelsecVariable.DEV_CH_NO, CVar.MelsecVariable.MODE, ref lpath);
@@ -341,16 +348,17 @@ namespace SLD_ALIGN_SW
                 else
                     CVar.MelsecVariable.mblnPlcCommStatus = false;
             }
-            catch
+            catch (Exception ex) when (ex is DllNotFoundException || ex is BadImageFormatException ||
+                                       ex is EntryPointNotFoundException)
             {
-
+                throw new InvalidOperationException("MELSEC x64 드라이버(MdFunc32.dll)를 확인하세요. " + ex.Message, ex);
             }
         }
 
         //Close
         private void MelsecClose()
         {
-            if (!CVar.MelsecVariable.mblnPlcCommStatus) return;
+            if (IsSimulationMode() || !CVar.MelsecVariable.mblnPlcCommStatus) return;
             nRtn = mdClose(lpath);
         }
 
@@ -358,7 +366,7 @@ namespace SLD_ALIGN_SW
         //Bit Read
         private void BitMelsecRead()
         {
-            if (!CVar.MelsecVariable.mblnPlcCommStatus) return;
+            if (IsSimulationMode() || !CVar.MelsecVariable.mblnPlcCommStatus) return;
 
             lock (CVar.MelsecVariable.mobjLock)
                 nRtn = mdReceiveEx(lpath, CVar.MelsecVariable.NETWORK_NO, CVar.MelsecVariable.STATION_NO, (int)eDevType.eBit, 0, ref CVar.MelsecVariable.READ_BIT_SIZE, CVar.MelsecVariable.mReadBitData);
@@ -367,7 +375,7 @@ namespace SLD_ALIGN_SW
         //Word Read
         private void WordMelsecRead()
         {
-            if (!CVar.MelsecVariable.mblnPlcCommStatus) return;
+            if (IsSimulationMode() || !CVar.MelsecVariable.mblnPlcCommStatus) return;
 
             lock (CVar.MelsecVariable.mobjLock)
                 nRtn = mdReceiveEx(lpath, CVar.MelsecVariable.NETWORK_NO, CVar.MelsecVariable.STATION_NO, (int)eDevType.eWord, 0, ref CVar.MelsecVariable.READ_WORD_SIZE, CVar.MelsecVariable.mReadWordData);
@@ -376,7 +384,7 @@ namespace SLD_ALIGN_SW
         //Bit Write
         private void BitMelsecWrite()
         {
-            if (!CVar.MelsecVariable.mblnPlcCommStatus) return;
+            if (IsSimulationMode() || !CVar.MelsecVariable.mblnPlcCommStatus) return;
 
             lock (CVar.MelsecVariable.mobjLock)
                 nRtn = mdSendEx(lpath, CVar.MelsecVariable.NETWORK_NO, CVar.MelsecVariable.STATION_NO, (int)eDevType.eBit, CVar.MelsecVariable.START_OUT_BIT, ref CVar.MelsecVariable.WRITE_BIT_SIZE, CVar.MelsecVariable.mWriteBitData);
@@ -385,7 +393,7 @@ namespace SLD_ALIGN_SW
         //Word Write
         private void WordMelsecWrite()
         {
-            if (!CVar.MelsecVariable.mblnPlcCommStatus) return;
+            if (IsSimulationMode() || !CVar.MelsecVariable.mblnPlcCommStatus) return;
 
             lock (CVar.MelsecVariable.mobjLock)
                 nRtn = mdSendEx(lpath, CVar.MelsecVariable.NETWORK_NO, CVar.MelsecVariable.STATION_NO, (int)eDevType.eWord, CVar.MelsecVariable.START_OUT_WORD, ref CVar.MelsecVariable.WRITE_WORD_SIZE, CVar.MelsecVariable.mWriteWordData);

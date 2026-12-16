@@ -22,7 +22,7 @@ namespace Obj_Log
 
             if (CVar.strLogPath == "")      return;
 
-            mstrDirectory = "D:\\Wonik\\Log\\" + DirectPath + "\\";
+            mstrDirectory = CVar.PathVariable.LogRootPath + DirectPath + "\\";
             //mstrDirectory = str + DirectPath + "\\";
             mstrFilePath = mstrDirectory + DateTime.Now.ToString("yyMMdd") + "_" + type.ToString() + ".csv";
             mstrHeader = header;

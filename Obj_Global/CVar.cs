@@ -170,6 +170,23 @@ namespace Obj_Global
 
         public class PathVariable
         {
+            public static bool SimulationMode = false;
+
+            public static string LogRootPath
+            {
+                get
+                {
+                    return SimulationMode
+                        ? System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "SimulationLog") + "\\"
+                        : "D:\\Wonik\\Log\\";
+                }
+            }
+
+            public static string AlignLogRootPath
+            {
+                get { return SimulationMode ? LogRootPath : "D:\\Log\\"; }
+            }
+
             public static string ALIGN_PATH;
             public static string CAMERA_PATH;
             public static string CAMERA_INI;
