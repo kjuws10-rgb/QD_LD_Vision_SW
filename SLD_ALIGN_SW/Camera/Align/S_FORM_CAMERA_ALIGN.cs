@@ -74,7 +74,7 @@ namespace SLD_ALIGN_SW
             cTimer = new CTimer();
             ReadParam();
             string strDirectoryLog = Application.StartupPath + "\\Camera";
-            string strDirectorySaveImageLog = "D:\\Wonik\\Log\\ImageLog\\Camera" + cCamera.CamNo + "\\";
+            string strDirectorySaveImageLog = CVar.PathVariable.LogRootPath + "ImageLog\\Camera" + cCamera.CamNo + "\\";
 
             // 이미지 저장 디렉토리 없을 시 폴더생성
             if (!Directory.Exists(strDirectorySaveImageLog))
@@ -607,7 +607,7 @@ namespace SLD_ALIGN_SW
             string strsubsection = "";
 
             strsubsection = String.Format("CAMERA{0}", cCamera.CamNo);
-            strDirectoryName = "D:\\Wonik\\Log\\ErrorImage\\Camera" + cCamera.CamNo + "\\";
+            strDirectoryName = CVar.PathVariable.LogRootPath + "ErrorImage\\Camera" + cCamera.CamNo + "\\";
 
             // 디렉토리 없을 시 폴더생성
             if (!Directory.Exists(strDirectoryName))
@@ -650,7 +650,7 @@ namespace SLD_ALIGN_SW
             string strsubsection = "";
 
             strsubsection = String.Format("CAMERA{0}", cCamera.CamNo);
-            strDirectoryName = "D:\\Wonik\\Log\\ImageLog\\Camera" + cCamera.CamNo + "\\";
+            strDirectoryName = CVar.PathVariable.LogRootPath + "ImageLog\\Camera" + cCamera.CamNo + "\\";
 
             // 디렉토리 없을 시 폴더생성
             if (!Directory.Exists(strDirectoryName))
@@ -684,7 +684,7 @@ namespace SLD_ALIGN_SW
 
             if (!cCamera.MarkFindFlag)
             {
-                strDirectoryName = "D:\\Wonik\\Log\\ErrorImage\\Camera" + cCamera.CamNo + "\\";
+                strDirectoryName = CVar.PathVariable.LogRootPath + "ErrorImage\\Camera" + cCamera.CamNo + "\\";
             }
             
             // 디렉토리 없을 시 폴더생성

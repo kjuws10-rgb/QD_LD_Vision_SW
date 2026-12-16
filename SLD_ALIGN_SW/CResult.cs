@@ -37,7 +37,7 @@ namespace SLD_ALIGN_SW
             {
                 case CEnum.eCAMMODE.ALIGN:
                     mstrDateTime = DateTime.Today.Year.ToString("d4") + DateTime.Today.Month.ToString("d2") + DateTime.Today.Day.ToString("d2");
-                    strDirectoryName = "D:\\Log\\DataLog\\";
+                    strDirectoryName = CVar.PathVariable.AlignLogRootPath + "DataLog\\";
                     strFileName = strDirectoryName + "[" + mstrDateTime + "]" + "AlignDataResult" + ".csv";
 
                     // 디렉토리 없을 시 폴더생성
@@ -84,7 +84,7 @@ namespace SLD_ALIGN_SW
 
                 case CEnum.eCAMMODE.REVIEW:
                     mstrDateTime = DateTime.Today.Year.ToString("d4") + DateTime.Today.Month.ToString("d2") + DateTime.Today.Day.ToString("d2");
-                    strDirectoryName = "D:\\Wonik\\Log\\DataLog\\";
+                    strDirectoryName = CVar.PathVariable.LogRootPath + "DataLog\\";
                     strFileName = strDirectoryName + "[" + mstrDateTime + "]" + "ReviewDataResult" + ".csv";
 
                     // 디렉토리 없을 시 폴더생성

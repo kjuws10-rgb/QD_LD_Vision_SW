@@ -15,7 +15,7 @@ namespace Obj_Log
 
         public CTxt(LOG_TXT type)
         {
-            string path = "D:\\Wonik\\Log\\" + type.ToString() +"\\";
+            string path = Obj_Global.CVar.PathVariable.LogRootPath + type.ToString() +"\\";
             string d = DateTime.Now.ToString("yyMMdd");
             this.m_strDirectory = String.Format(path);
             this.m_strFilePath = m_strDirectory + "\\" + d + "_" + type.ToString() + ".txt";
@@ -23,7 +23,7 @@ namespace Obj_Log
 
         public void LogSet(LOG_TXT type, object data)
         {
-            string path = "D:\\Wonik\\Log\\" + type.ToString() + "\\";
+            string path = Obj_Global.CVar.PathVariable.LogRootPath + type.ToString() + "\\";
             string d = DateTime.Now.ToString("yyMMdd");
             if (!Directory.Exists(path))
             {

@@ -335,7 +335,7 @@ namespace SLD_ALIGN_SW
 
         private void plcCommToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (!CheckProcessMode(sender, false))
+            if (pMain.fMain.fInitSetting.SimMode || !CheckProcessMode(sender, false))
                 return;
 
             foreach (Process process in Process.GetProcesses())

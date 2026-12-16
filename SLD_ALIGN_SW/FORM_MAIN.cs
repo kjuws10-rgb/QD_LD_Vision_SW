@@ -17,7 +17,7 @@ namespace SLD_ALIGN_SW
         public P_FORM_INIT_SETTING fInitSetting;
         public MainControl pMain;
 
-        public FORM_MAIN()
+        public FORM_MAIN(P_FORM_INIT_SETTING settings)
         {
             InitializeComponent();
             WindowState = FormWindowState.Minimized;
@@ -36,13 +36,7 @@ namespace SLD_ALIGN_SW
             this.panelAbort.Controls.Add(btnAbort);
             this.btnAbort.Text = "PROGRAM ABORT";
 
-            fInitSetting = new P_FORM_INIT_SETTING();
-
-            if (fInitSetting.ShowDialog(this) != DialogResult.OK)
-            {
-                Application.ExitThread();
-                Environment.Exit(0);
-            }
+            fInitSetting = settings;
 
             // MainControl 클래스 초기화
             Initialize();
@@ -114,29 +108,39 @@ namespace SLD_ALIGN_SW
 
         private void timerInit_Tick(object sender, EventArgs e)
         {
-            if (!pMain.Initialize())
+            bool initialized;
+            timerInit.Stop();
+            try
+            {
+                initialized = pMain.Initialize();
+            }
+            catch (Exception ex)
+            {
+                if (pMain.pfSystemInit != null)
+                    pMain.pfSystemInit.Hide();
+                pMain.Deinitialize();
+                MessageBox.Show("초기화 단계 " + pMain.InitIndex + Environment.NewLine + ex.Message,
+                    "프로그램 시작 실패", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                Environment.Exit(1);
+                return;
+            }
+
+            if (!initialized)
             {
                 pMain.InitIndex++;
+                timerInit.Start();
+                return;
             }
-            else
-            {
-                if (pMain.InitIndex < 10)
-                {
-                    timerInit.Enabled = false;
-                }
-                else if (pMain.InitIndex == 100)
-                {
-                    pMain.pfSystemInit.Hide();
-                    pMain.pfSystemInit = null;
-                    pMain.fTop.Show();
-                    pMain.fBottom.Show();
-                    pMain.fAlign.Show();
-                    timerDataUpdate.Enabled = true;
-                    timerInit.Enabled = false;
-                    WindowState = FormWindowState.Maximized;
 
-                   
-                }
+            if (pMain.InitIndex == 100)
+            {
+                pMain.pfSystemInit.Hide();
+                pMain.pfSystemInit = null;
+                pMain.fTop.Show();
+                pMain.fBottom.Show();
+                pMain.fAlign.Show();
+                timerDataUpdate.Enabled = true;
+                WindowState = FormWindowState.Maximized;
             }
         }
 
@@ -153,16 +157,21 @@ namespace SLD_ALIGN_SW
                 // 스레드 정지
                 pMain.Deinitialize();
                 
-                foreach (Process process in Process.GetProcesses())
+                if (!fInitSetting.SimMode)
+                    StopMelServer();
+                Environment.Exit(0);
+            }
+        }
+
+        private static void StopMelServer()
+        {
+            foreach (Process process in Process.GetProcesses())
+            {
+                using (process)
                 {
                     if (process.ProcessName.StartsWith("MelServer"))
-                    {
                         process.Kill();
-                        process.Dispose();
-                        process.Close();
-                    }
                 }
-                Environment.Exit(0);
             }
         }
 

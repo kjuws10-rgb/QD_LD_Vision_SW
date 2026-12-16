@@ -36,8 +36,8 @@ namespace SLD_ALIGN_SW
             pMain = mc;
             cFileIni = new CIni("LOG VIEWER");
             CVar.PathVariable.CAMERA_INI = Application.StartupPath + "\\Camera\\Camera.ini";
-            LOG_PATH = "D:\\Wonik\\\\Log\\DataLog";
-            IMAGE_FILE_PATH = "D:\\Wonik\\Log\\ImageLog";
+            LOG_PATH = CVar.PathVariable.LogRootPath + "DataLog";
+            IMAGE_FILE_PATH = CVar.PathVariable.LogRootPath + "ImageLog";
 
             try
             {
@@ -269,7 +269,7 @@ namespace SLD_ALIGN_SW
 
         private void btnLogFolderOpen_Click(object sender, EventArgs e)
         {
-            string path = "D:\\Wonik\\Log";
+            string path = CVar.PathVariable.LogRootPath;
             System.Diagnostics.Process.Start(path);
         }
 

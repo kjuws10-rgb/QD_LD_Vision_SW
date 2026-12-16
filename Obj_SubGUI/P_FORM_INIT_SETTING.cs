@@ -24,6 +24,10 @@ namespace Obj_SubGUI
         public P_FORM_INIT_SETTING()
         {
             InitializeComponent();
+#if DEBUG
+            // F5 starts with the non-equipment choice. Release keeps the site default.
+            rdModeSimulation.Checked = true;
+#endif
             this.StartPosition = FormStartPosition.CenterScreen;
             this.TopMost = true;
         }

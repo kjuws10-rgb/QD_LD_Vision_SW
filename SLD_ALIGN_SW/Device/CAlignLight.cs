@@ -79,6 +79,12 @@ namespace SLD_ALIGN_SW
             Initialize();
         }
 
+        private bool IsSimulationMode()
+        {
+            return pMain != null && pMain.fMain != null &&
+                pMain.fMain.fInitSetting != null && pMain.fMain.fInitSetting.SimMode;
+        }
+
         private void Initialize()
         {
             Array.Clear(receiveBytes, 0x0, receiveBytes.Length);
@@ -218,6 +224,12 @@ namespace SLD_ALIGN_SW
 
         public bool Connection()
         {
+            if (IsSimulationMode())
+            {
+                mblnCommStatus = false;
+                return false;
+            }
+
             if (!CVar.LIGHT_CONTROL_ENABLE)
             {
                 mblnCommStatus = false;
@@ -270,6 +282,12 @@ namespace SLD_ALIGN_SW
 
         private bool EnsureConnected()
         {
+            if (IsSimulationMode())
+            {
+                mblnCommStatus = false;
+                return false;
+            }
+
             lock (m_objSocketLock)
             {
                 if (sockAlignLight != null && sockAlignLight.Connected)
@@ -704,6 +722,12 @@ namespace SLD_ALIGN_SW
 
         private int nMakeHexData(string strData)
         {
+            if (IsSimulationMode())
+            {
+                mblnCommStatus = false;
+                return 1;
+            }
+
             int nRet = 1;
             int bufPos = 0;
             int datasize = 0;
@@ -972,6 +996,12 @@ namespace SLD_ALIGN_SW
 
         public override void Run()
         {
+            if (IsSimulationMode())
+            {
+                mblnCommStatus = false;
+                return;
+            }
+
             if (mblnDisposing) return;
 
             try
