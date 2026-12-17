@@ -261,7 +261,7 @@ namespace SLD_ALIGN_SW
 
                     bool bRet = TryConnect_NoLock();
 
-                    mblnConnecting = false;
+                    //mblnConnecting = false;
 
                     return bRet;
                 }
