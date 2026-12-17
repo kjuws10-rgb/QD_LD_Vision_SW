@@ -29,21 +29,18 @@ namespace SLD_ALIGN_SW
 
         private string strSTX = "02";
         private string strETX = "03";
-        private string m_strSend = "";
 
         private byte[] receiveBytes = new byte[CVar.LIGHT_CONTROL_RECV_BUFFER_SIZE];
         private List<byte> m_lstRecvBuffer = new List<byte>(CVar.LIGHT_CONTROL_PACKET_BUFFER_SIZE);
         private readonly object m_objRecvLock = new object();
 
-        private int nSetChannel = 0;
-        private int nSetLightValue = 0;
+        // Fine Light 채널은 CH1~CH4이며 일괄 송신 배열만 0부터 시작한다.
+        private const int MaxChannels = 4;
+        private readonly int[] nSetLightAll = new int[MaxChannels];
+        private readonly int[] nGetLightValue = new int[MaxChannels + 1];
+        private readonly bool[] mblnGetLightOnOff = new bool[MaxChannels + 1];
 
-        private int[] nSetLightAll = new int[CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER + 1];
-
-        private int[] nGetLightValue = new int[CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER + 1];
-        private bool[] mblnGetLightOnOff = new bool[CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER + 1];
-
-        private bool mblnCommStatus = false;
+        private volatile bool mblnCommStatus = false;
         public bool CommStatus { get { return mblnCommStatus; } }
 
         private readonly object m_objDiagLock = new object();
@@ -63,7 +60,7 @@ namespace SLD_ALIGN_SW
         private string mstrLastSocketError = "";
 
         private readonly object m_objSocketLock = new object();
-        private bool mblnDisposing = false;
+        private volatile bool mblnDisposing = false;
         private bool mblnConnecting = false;
 
         private DateTime mdtLastReconnectTry = DateTime.MinValue;
@@ -81,8 +78,8 @@ namespace SLD_ALIGN_SW
 
         private bool IsSimulationMode()
         {
-            return pMain != null && pMain.fMain != null &&
-                pMain.fMain.fInitSetting != null && pMain.fMain.fInitSetting.SimMode;
+            return CVar.PathVariable.SimulationMode || (pMain != null && pMain.fMain != null &&
+                pMain.fMain.fInitSetting != null && pMain.fMain.fInitSetting.SimMode);
         }
 
         private void Initialize()
@@ -97,17 +94,15 @@ namespace SLD_ALIGN_SW
                 m_lstRecvBuffer.Clear();
             }
 
-            IPSetting(nControllerNum);
-
             mblnDisposing = false;
-
+            ReadParam();
             Connection();
         }
 
-        private void IPSetting(int nNum)
+        public void ReadParam()
         {
-            strController_IP = CVar.GetLightControlIP(nNum);
-            nController_PORT = CVar.GetLightControlPort(nNum);
+            strController_IP = CVar.GetLightControlIP(nControllerNum);
+            nController_PORT = CVar.GetLightControlPort(nControllerNum);
         }
 
         public void DeInitialize()
@@ -156,6 +151,8 @@ namespace SLD_ALIGN_SW
             }
 
             mblnCommStatus = false;
+            lock (m_objRecvLock)
+                m_lstRecvBuffer.Clear();
         }
 
         private void CreateSocket_NoLock()
@@ -191,25 +188,23 @@ namespace SLD_ALIGN_SW
         {
             try
             {
+                ReadParam();
                 CreateSocket_NoLock();
 
                 IPEndPoint ep = new IPEndPoint(IPAddress.Parse(strController_IP), nController_PORT);
 
                 IAsyncResult ar = sockAlignLight.BeginConnect(ep, null, null);
-                bool bConnected = ar.AsyncWaitHandle.WaitOne(mintConnectTimeoutMs, true);
+                bool bConnected;
+                using (var wait = ar.AsyncWaitHandle)
+                    bConnected = wait.WaitOne(mintConnectTimeoutMs, true);
 
                 if (!bConnected)
                 {
-                    try { sockAlignLight.Close(); }
-                    catch { }
-
-                    sockAlignLight = null;
-                    mblnCommStatus = false;
+                    SafeCloseSocket_NoLock();
                     return false;
                 }
 
                 sockAlignLight.EndConnect(ar);
-
                 mblnCommStatus = (sockAlignLight != null && sockAlignLight.Connected);
 
                 return mblnCommStatus;
@@ -224,30 +219,24 @@ namespace SLD_ALIGN_SW
 
         public bool Connection()
         {
-            if (IsSimulationMode())
-            {
-                mblnCommStatus = false;
-                return false;
-            }
-
-            if (!CVar.LIGHT_CONTROL_ENABLE)
-            {
-                mblnCommStatus = false;
-                return false;
-            }
-
-            if (mblnDisposing)
-                return false;
-
             lock (m_objSocketLock)
             {
                 try
                 {
-                    if (sockAlignLight != null && sockAlignLight.Connected)
+                    if (IsSimulationMode() || !CVar.LIGHT_CONTROL_ENABLE || mblnDisposing)
+                    {
+                        SafeCloseSocket_NoLock();
+                        return false;
+                    }
+
+                    if (IsSocketConnected_NoLock())
                     {
                         mblnCommStatus = true;
                         return true;
                     }
+
+                    if (sockAlignLight != null)
+                        SafeCloseSocket_NoLock();
 
                     DateTime dtNow = DateTime.Now;
                     if ((dtNow - mdtLastReconnectTry).TotalMilliseconds < mintReconnectIntervalMs)
@@ -282,21 +271,7 @@ namespace SLD_ALIGN_SW
 
         private bool EnsureConnected()
         {
-            if (IsSimulationMode())
-            {
-                mblnCommStatus = false;
-                return false;
-            }
-
-            lock (m_objSocketLock)
-            {
-                if (sockAlignLight != null && sockAlignLight.Connected)
-                {
-                    mblnCommStatus = true;
-                    return true;
-                }
-            }
-
+            // 이미 연결된 경우에도 Simulation과 사용 여부를 다시 확인한다.
             return Connection();
         }
 
@@ -383,33 +358,15 @@ namespace SLD_ALIGN_SW
                 return false;
             }
 
-            string strCh = "";
-            int nRet = 0;
+            // Fine Light는 밝기와 ON/OFF 명령을 독립적으로 처리한다.
+            int value = LimitLightValue(nValue);
+            string frame = func_GetComString(value, ChannelChecked(ch));
+            if (nMakeHexData(frame) != 0) return false;
 
-            nSetChannel = ch;
-            nSetLightValue = LimitLightValue(nValue);
-
-            strCh = ChannelChecked(nSetChannel);
-
-            m_strSend = func_GetComString(nSetLightValue, strCh);
-            nRet = nMakeHexData(m_strSend);
-
-            if (nRet == 0)
-            {
-                if (bSaveIni)
-                {
-                    SetCachedLightValue(ch, nSetLightValue);
-                    SetCachedLightOnOff(ch, nSetLightValue > 0);
-                }
-                else
-                {
-                    SetCachedLightValueNoSave(ch, nSetLightValue);
-                    SetCachedLightOnOffNoSave(ch, nSetLightValue > 0);
-                }
-
-                return true;
-            }
-            else return false;
+            nGetLightValue[ch] = value;
+            if (bSaveIni)
+                SaveChannelStateToIni(ch, value, null);
+            return true;
         }
 
         public bool SetLightOnOff(bool bonoff, int ch)
@@ -439,8 +396,7 @@ namespace SLD_ALIGN_SW
 
             strComWriteString = strSTX;
 
-            nSetChannel = ch;
-            strCh = ChannelChecked(nSetChannel);
+            strCh = ChannelChecked(ch);
             strComWriteString += strCh;
 
             if (true == bonoff) strOnOff = String.Format("{0}ON", ch);
@@ -465,48 +421,22 @@ namespace SLD_ALIGN_SW
 
         public void SetLightAllChData(int nValue, int ch)
         {
-            if (ch <= 0) return;
-            if (ch > CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER) return;
-
-            int nIndex = ch - 1;
-
-            if (nIndex < 0) return;
-            if (nIndex >= nSetLightAll.Length) return;
-
-            nSetLightAll[nIndex] = LimitLightValue(nValue);
+            if (!IsValidProtocolChannel(ch)) return;
+            nSetLightAll[ch - 1] = LimitLightValue(nValue);
         }
 
         public bool SetLightAllCh()
         {
-            if (!EnsureConnected()) return false;
+            if (!ValidChannelCount() || !EnsureConnected()) return false;
 
-            string strCh = "";
-            int nRet = 0;
-
-            strCh = str2hex("A");
-            m_strSend = func_GetAllChComString(strCh);
-            nRet = nMakeHexData(m_strSend);
-
-            if (nRet == 0)
-            {
-                for (int ch = 1; ch <= CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER; ch++)
-                {
-                    int nIndex = ch - 1;
-
-                    if (nIndex >= 0 && nIndex < nSetLightAll.Length)
-                    {
-                        SetCachedLightValue(ch, nSetLightAll[nIndex]);
-                        SetCachedLightOnOff(ch, nSetLightAll[nIndex] > 0);
-                    }
-                }
-
-                return true;
-            }
-            else return false;
+            // A 명령은 밝기만 전송한다. 표시값은 장치의 A 응답으로 갱신한다.
+            string frame = func_GetAllChComString(str2hex("A"));
+            return nMakeHexData(frame) == 0;
         }
 
         public bool SetLightOnOffAllCh()
         {
+            if (!ValidChannelCount()) return false;
             bool[] arrOnOff = new bool[CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER];
 
             for (int i = 0; i < arrOnOff.Length; i++)
@@ -527,7 +457,7 @@ namespace SLD_ALIGN_SW
 
         private bool SetLightOnOffAllChInternal(bool[] arrOnOff, bool bSaveIni)
         {
-            if (!EnsureConnected()) return false;
+            if (!ValidChannelCount() || !EnsureConnected()) return false;
             if (arrOnOff == null) return false;
             if (arrOnOff.Length < CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER) return false;
 
@@ -615,13 +545,7 @@ namespace SLD_ALIGN_SW
 
             for (int i = 0; i < CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER; i++)
             {
-                if (nSetLightAll[i] < CVar.LIGHT_CONTROL_VALUE_MIN)
-                    nSetLightAll[i] = CVar.LIGHT_CONTROL_VALUE_MIN;
-
-                if (nSetLightAll[i] > CVar.LIGHT_CONTROL_VALUE_MAX)
-                    nSetLightAll[i] = CVar.LIGHT_CONTROL_VALUE_MAX;
-
-                strKnobPos = String.Format("{0}", nSetLightAll[i]);
+                strKnobPos = String.Format("{0}", LimitLightValue(nSetLightAll[i]));
                 int nLength = strKnobPos.Length;
 
                 if (nLength <= 1) strComWriteString = strComWriteString + str2hex("0") + str2hex("0");
@@ -765,14 +689,20 @@ namespace SLD_ALIGN_SW
             {
                 try
                 {
-                    if (sockAlignLight != null && sockAlignLight.Connected)
+                    if (IsSimulationMode() || !CVar.LIGHT_CONTROL_ENABLE || mblnDisposing)
+                    {
+                        SafeCloseSocket_NoLock();
+                        return 1;
+                    }
+
+                    if (IsSocketConnected_NoLock())
                     {
                         UpdateLastTxInfo(Send_buff, bufPos);
 
                         int nSend = sockAlignLight.Send(Send_buff, bufPos, SocketFlags.None);
 
                         if (nSend == bufPos) nRet = 0;
-                        else nRet = 1;
+                        else SafeCloseSocket_NoLock();
                     }
                     else
                     {
@@ -873,6 +803,7 @@ namespace SLD_ALIGN_SW
             }
         }
 
+        // IT LD Fine Light 응답은 현재값만 갱신하며 QD 설정과 일괄 송신 대기값을 유지한다.
         private void ParseOnePacket(byte[] data)
         {
             if (data == null) return;
@@ -891,6 +822,7 @@ namespace SLD_ALIGN_SW
 
             try
             {
+                // 3byte ACK / NACK
                 if (data.Length == 3)
                 {
                     if (data[1] == 0x06)
@@ -903,6 +835,8 @@ namespace SLD_ALIGN_SW
                     return;
                 }
 
+                // 6byte RETURN
+                // [0x02][채널][데이터3byte][0x03]
                 if (data.Length == 6)
                 {
                     int nCh = 0;
@@ -919,26 +853,30 @@ namespace SLD_ALIGN_SW
 
                     int nValue = 0;
 
-                    if (Int32.TryParse(strData, out nValue))
+                    // 밝기값 RETURN : "000" ~ "255"
+                    if (Int32.TryParse(strData, out nValue) && nValue >= 0 && nValue <= 255)
                     {
-                        SetCachedLightValue(nCh, nValue);
+                        nGetLightValue[nCh] = nValue;
                         return;
                     }
 
+                    // ON/OFF RETURN : "1ON", "2ON", "1OF", "2OF" ...
                     if (strData.EndsWith("ON"))
                     {
-                        SetCachedLightOnOff(nCh, true);
+                        mblnGetLightOnOff[nCh] = true;
                         return;
                     }
                     else if (strData.EndsWith("OF"))
                     {
-                        SetCachedLightOnOff(nCh, false);
+                        mblnGetLightOnOff[nCh] = false;
                         return;
                     }
 
                     return;
                 }
 
+                // 18byte RETURN
+                // [0x02][A/B][15byte data][0x03]
                 if (data.Length == 18)
                 {
                     string strCmd = Convert.ToString(Convert.ToChar(data[1]));
@@ -953,12 +891,10 @@ namespace SLD_ALIGN_SW
                         for (int i = 0; i < arrVal.Length; i++)
                         {
                             int nValue = 0;
-                            int nCh = i + 1;
+                            if (!IsValidProtocolChannel(i + 1)) break;
 
-                            if (!IsValidProtocolChannel(nCh)) break;
-
-                            if (Int32.TryParse(arrVal[i], out nValue))
-                                SetCachedLightValue(nCh, nValue);
+                            if (Int32.TryParse(arrVal[i], out nValue) && nValue >= 0 && nValue <= 255)
+                                nGetLightValue[i + 1] = nValue;
                         }
                     }
                     else if (strCmd == "B")
@@ -972,14 +908,13 @@ namespace SLD_ALIGN_SW
                             if (strItem.Length < 3) continue;
 
                             int nCh = 0;
-
                             if (!Int32.TryParse(strItem.Substring(0, 1), out nCh)) continue;
                             if (!IsValidProtocolChannel(nCh)) continue;
 
                             if (strItem.EndsWith("ON"))
-                                SetCachedLightOnOff(nCh, true);
+                                mblnGetLightOnOff[nCh] = true;
                             else if (strItem.EndsWith("OF"))
-                                SetCachedLightOnOff(nCh, false);
+                                mblnGetLightOnOff[nCh] = false;
                         }
                     }
 
@@ -996,13 +931,13 @@ namespace SLD_ALIGN_SW
 
         public override void Run()
         {
-            if (IsSimulationMode())
+            if (mblnDisposing) return;
+            if (IsSimulationMode() || !CVar.LIGHT_CONTROL_ENABLE)
             {
-                mblnCommStatus = false;
+                lock (m_objSocketLock)
+                    SafeCloseSocket_NoLock();
                 return;
             }
-
-            if (mblnDisposing) return;
 
             try
             {
@@ -1012,37 +947,21 @@ namespace SLD_ALIGN_SW
                     return;
                 }
 
-                byte[] byRecv = null;
-                int nRecv = 0;
-
                 lock (m_objSocketLock)
                 {
-                    if (sockAlignLight == null || !sockAlignLight.Connected)
-                    {
-                        mblnCommStatus = false;
-                        return;
-                    }
-
-                    if (sockAlignLight.Available <= 0)
-                        return;
-
-                    nRecv = sockAlignLight.Receive(receiveBytes, 0, receiveBytes.Length, SocketFlags.None);
-
-                    if (nRecv > 0)
-                    {
-                        byRecv = new byte[nRecv];
-                        Buffer.BlockCopy(receiveBytes, 0, byRecv, 0, nRecv);
-                    }
-                    else
+                    if (!IsSocketConnected_NoLock())
                     {
                         SafeCloseSocket_NoLock();
                         return;
                     }
-                }
 
-                if (byRecv != null && nRecv > 0)
-                {
-                    RecvDataParsing(byRecv, nRecv);
+                    if (sockAlignLight.Available <= 0) return;
+
+                    int nRecv = sockAlignLight.Receive(receiveBytes, 0, receiveBytes.Length, SocketFlags.None);
+                    if (nRecv > 0)
+                        RecvDataParsing(receiveBytes, nRecv);
+                    else
+                        SafeCloseSocket_NoLock();
                 }
             }
             catch (SocketException ex)
@@ -1065,32 +984,22 @@ namespace SLD_ALIGN_SW
             }
         }
 
-        private bool IsConnectedAviable(Socket s)
+        private bool IsSocketConnected_NoLock()
         {
-            lock (m_objSocketLock)
-            {
-                try
-                {
-                    if (s == null) return false;
-                    if (!s.Connected) return false;
+            // 상대가 정상 종료해도 다음 통신 전까지 Connected가 true일 수 있다.
+            return sockAlignLight != null && sockAlignLight.Connected &&
+                !(sockAlignLight.Poll(0, SelectMode.SelectRead) && sockAlignLight.Available == 0);
+        }
 
-                    return true;
-                }
-                catch
-                {
-                    return false;
-                }
-            }
+        private static bool ValidChannelCount()
+        {
+            return CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER >= 1 &&
+                   CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER <= MaxChannels;
         }
 
         private bool IsValidProtocolChannel(int nCh)
         {
-            int nMaxCh = CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER;
-
-            if (nCh < 1) return false;
-            if (nCh > nMaxCh) return false;
-
-            return true;
+            return ValidChannelCount() && nCh >= 1 && nCh <= CVar.LIGHT_CONTROL_CHANNEL_PER_CONTROLLER;
         }
 
         private void SetLocalInvalidChannelDiag(string strCmd, int nCh)
@@ -1108,10 +1017,11 @@ namespace SLD_ALIGN_SW
 
         private int LimitLightValue(int nValue)
         {
-            return CVar.LimitLightValue(nValue);
+            // 장치 범위(0~255) 안에서 QD의 최소·최대 밝기를 적용한다.
+            return Math.Max(0, Math.Min(255, CVar.LimitLightValue(nValue)));
         }
 
-        private void SaveChannelStateToIni(int nChannel)
+        private void SaveChannelStateToIni(int nChannel, int? value, bool? on)
         {
             try
             {
@@ -1121,13 +1031,7 @@ namespace SLD_ALIGN_SW
                 if (pMain.cLightParam == null)
                     pMain.cLightParam = new CLightParameterStore();
 
-                pMain.cLightParam.SaveLightByControllerChannel(
-                    pMain,
-                    nControllerNum,
-                    nChannel,
-                    GetCachedLightValue(nChannel),
-                    GetCachedLightOnOff(nChannel)
-                    );
+                pMain.cLightParam.SaveChannelEdit(nControllerNum, nChannel, value, on);
             }
             catch
             {
@@ -1136,8 +1040,9 @@ namespace SLD_ALIGN_SW
 
         public void SetCachedLightValue(int nChannel, int nValue)
         {
+            if (!IsValidProtocolChannel(nChannel)) return;
             SetCachedLightValueNoSave(nChannel, nValue);
-            SaveChannelStateToIni(nChannel);
+            SaveChannelStateToIni(nChannel, LimitLightValue(nValue), null);
         }
 
         public void SetCachedLightValueNoSave(int nChannel, int nValue)
@@ -1163,8 +1068,9 @@ namespace SLD_ALIGN_SW
 
         public void SetCachedLightOnOff(int nChannel, bool bOnOff)
         {
+            if (!IsValidProtocolChannel(nChannel)) return;
             SetCachedLightOnOffNoSave(nChannel, bOnOff);
-            SaveChannelStateToIni(nChannel);
+            SaveChannelStateToIni(nChannel, null, bOnOff);
         }
 
         public void SetCachedLightOnOffNoSave(int nChannel, bool bOnOff)
@@ -1756,6 +1662,32 @@ namespace SLD_ALIGN_SW
             }
         }
 
+        // 수동 변경한 항목만 저장한다. 다른 항목에 AutoLight 임시 상태나 수신값을 덮어쓰지 않는다.
+        internal void SaveChannelEdit(int controller, int channel, int? value, bool? on)
+        {
+            EnsureDefault();
+            string controllerSection = "CONTROLLER" + controller;
+            if (value.HasValue)
+                WriteInt(controllerSection, "CH" + channel + "_VALUE", value.Value);
+            if (on.HasValue)
+                WriteBool(controllerSection, "CH" + channel + "_ONOFF", on.Value);
+
+            int camera;
+            bool spot;
+            if (!GetCameraByControllerChannel(controller, channel, out camera, out spot)) return;
+
+            string cameraSection = "CAMERA" + camera;
+            string key = spot ? "SpotLight" : "RingLight";
+            if (value.HasValue)
+            {
+                WriteInt(cameraSection, key, value.Value);
+                if (CVar.LIGHT_PARAM_MIRROR_CAMERA_INI && !String.IsNullOrEmpty(CVar.PathVariable.CAMERA_INI))
+                    cFileIni.Set(cameraSection, key, value.Value.ToString(), CVar.PathVariable.CAMERA_INI, false);
+            }
+            if (on.HasValue)
+                WriteBool(cameraSection, key + "On", on.Value);
+        }
+
         public bool SaveLightByControllerChannel(MainControl pMain, int nControllerIndex, int nChannel, int nValue, bool bOnOff)
         {
             bool bRet = true;
@@ -2010,25 +1942,18 @@ namespace SLD_ALIGN_SW
 
                     ReadCameraLight(cam, out nSpotValue, out bSpotOn, out nRingValue, out bRingOn);
 
-                    pMain.cAlignLight[nControllerIndex].SetCachedLightValueNoSave(nSpotChannel, nSpotValue);
-                    pMain.cAlignLight[nControllerIndex].SetCachedLightValueNoSave(nRingChannel, nRingValue);
-
-                    pMain.cAlignLight[nControllerIndex].SetCachedLightOnOffNoSave(nSpotChannel, bSpotOn);
-                    pMain.cAlignLight[nControllerIndex].SetCachedLightOnOffNoSave(nRingChannel, bRingOn);
-
+                    CAlignLight light = pMain.cAlignLight[nControllerIndex];
                     if (bSendToController)
                     {
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightValue(nSpotChannel, nSpotValue))
-                            bRet = false;
-
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightOnOff(bSpotOn, nSpotChannel))
-                            bRet = false;
-
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightValue(nRingChannel, nRingValue))
-                            bRet = false;
-
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightOnOff(bRingOn, nRingChannel))
-                            bRet = false;
+                        if (!ApplyChannel(light, nSpotChannel, nSpotValue, bSpotOn)) bRet = false;
+                        if (!ApplyChannel(light, nRingChannel, nRingValue, bRingOn)) bRet = false;
+                    }
+                    else
+                    {
+                        light.SetCachedLightValueNoSave(nSpotChannel, nSpotValue);
+                        light.SetCachedLightValueNoSave(nRingChannel, nRingValue);
+                        light.SetCachedLightOnOffNoSave(nSpotChannel, bSpotOn);
+                        light.SetCachedLightOnOffNoSave(nRingChannel, bRingOn);
                     }
                 }
             }
@@ -2038,6 +1963,14 @@ namespace SLD_ALIGN_SW
             }
 
             return bRet;
+        }
+
+        private static bool ApplyChannel(CAlignLight light, int channel, int value, bool on)
+        {
+            bool valueSent = light.SetLightValueNoSave(channel, value);
+            // 밝기 전송 실패 시 이전 밝기로 켜지 않도록 ON을 생략하고 OFF는 시도한다.
+            if (!valueSent && on) return false;
+            return light.SetLightOnOffNoSave(on, channel) && valueSent;
         }
 
         public bool ApplySavedCameraLightForAutoProcess(MainControl pMain, bool bLightOn, bool bSendToController)
@@ -2124,24 +2057,16 @@ namespace SLD_ALIGN_SW
                 else
                     bRuntimeOn = false;
 
-                pMain.cAlignLight[nControllerIndex].SetCachedLightValueNoSave(nChannel, nValue);
-                pMain.cAlignLight[nControllerIndex].SetCachedLightOnOffNoSave(nChannel, bRuntimeOn);
-
+                CAlignLight light = pMain.cAlignLight[nControllerIndex];
                 if (bSendToController)
                 {
-                    if (bLightOn)
-                    {
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightValueNoSave(nChannel, nValue))
-                            bRet = false;
-
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightOnOffNoSave(bRuntimeOn, nChannel))
-                            bRet = false;
-                    }
-                    else
-                    {
-                        if (!pMain.cAlignLight[nControllerIndex].SetLightOnOffNoSave(false, nChannel))
-                            bRet = false;
-                    }
+                    bRet = bLightOn ? ApplyChannel(light, nChannel, nValue, bRuntimeOn)
+                                    : light.SetLightOnOffNoSave(false, nChannel);
+                }
+                else
+                {
+                    light.SetCachedLightValueNoSave(nChannel, nValue);
+                    light.SetCachedLightOnOffNoSave(nChannel, bRuntimeOn);
                 }
             }
             catch
